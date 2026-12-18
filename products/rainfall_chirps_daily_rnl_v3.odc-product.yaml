@@ -1,6 +1,8 @@
 ---
 name: rainfall_chirps_daily_rnl_v3
-description: CHIRPS v3 final daily rainfall over Africa using ERA5 temporal disaggregation
+description: >-
+  CHIRPS v3 final daily rainfall over Africa using ERA5 temporal
+  disaggregation
 metadata_type: eo3
 license: CC-BY-4.0
 metadata:
