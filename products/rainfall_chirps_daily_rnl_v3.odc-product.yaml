@@ -1,0 +1,20 @@
+---
+name: rainfall_chirps_daily_rnl_v3
+description: >-
+  CHIRPS v3 final daily rainfall over Africa using ERA5 temporal
+  disaggregation
+metadata_type: eo3
+license: CC-BY-4.0
+metadata:
+  product:
+    name: rainfall_chirps_daily_rnl_v3
+storage:
+  crs: EPSG:4326
+  resolution:
+    longitude: 0.05000000074505806
+    latitude: -0.05000000074505806
+measurements:
+  - name: rainfall
+    dtype: float32
+    nodata: -9999
+    units: mm
